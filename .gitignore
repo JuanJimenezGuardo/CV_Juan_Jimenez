@@ -15,3 +15,4 @@
 # Cualquier otro PDF suelto queda fuera:
 *.pdf
 !main.pdf
+!main-en.pdf

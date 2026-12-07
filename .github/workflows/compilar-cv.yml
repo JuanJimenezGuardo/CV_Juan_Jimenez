@@ -29,25 +29,29 @@ jobs:
       - name: Compilar main.tex con XeLaTeX
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: main.tex
+          root_file: |
+            main.tex
+            main-en.tex
           latexmk_use_xelatex: true
 
       - name: Publicar el PDF como artefacto descargable
         uses: actions/upload-artifact@v4
         with:
           name: CV_Juan_Jimenez
-          path: main.pdf
+          path: |
+            main.pdf
+            main-en.pdf
           if-no-files-found: error
 
       - name: Versionar el PDF si cambio
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain main.pdf)" ]; then
+          if [ -z "$(git status --porcelain main.pdf main-en.pdf)" ]; then
             echo "El PDF no cambio; no hay nada que commitear."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add main.pdf
+          git add main.pdf main-en.pdf
           git commit -m "chore: recompilar CV [skip ci]"
           git push
