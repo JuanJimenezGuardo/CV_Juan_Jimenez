@@ -46,6 +46,7 @@
 % su tamano, para que haya jerarquia visual entre nombre, cargo y contacto.
 \makeatletter
 \renewcommand*{\namefont}{\Huge\bfseries\upshape}
+\renewcommand*{\namestyle}[1]{{\namefont\textcolor{black}{#1}}}  % nombre completo en un solo negro
 \renewcommand*{\titlefont}{\Large\mdseries\upshape}
 % Cargo en su propia línea, mas pequeno que el nombre y con aire debajo.
 \renewcommand*{\titlestyle}[1]{\\[0.7em]{\titlefont\textcolor{color2}{\@title}}\vspace{0.9em}}
