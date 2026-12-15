@@ -45,7 +45,7 @@ y los diffs de Git quedan acotados a la sección que realmente cambió.
 ├── main.pdf                  # CV compilado, versionado a propósito
 ├── src/
 │   ├── perfil.tex            # Perfil profesional
-│   ├── experiencia.tex       # Experiencia profesional (COTECMAR)
+│   ├── experiencia.tex       # Experiencia profesional
 │   ├── educacion.tex         # Formación académica y certificaciones
 │   ├── habilidades.tex       # Competencias técnicas
 │   ├── proyectos.tex         # Proyectos destacados
@@ -86,7 +86,7 @@ Mi diferencial no está en un solo lado de la mesa, sino en la bisagra entre los
 | Documentación técnica y versionada del esquema | Gestión ágil con stakeholders (Scrum, victorias tempranas, MVP acotado) |
 
 La consecuencia práctica: no traduzco requerimientos, los **cuestiono** antes de convertirlos
-en esquema. Varias de las decisiones que documenté en producción nacieron de detectar que lo
+en esquema. Varias de las decisiones que he documentado nacieron de detectar que lo
 que se pedía contradecía la realidad operativa del negocio.
 
 ---
@@ -159,7 +159,7 @@ lualatex main.tex
 ## 📫 Contacto
 
 - **Email:** juanjimenezg207@gmail.com
-- **LinkedIn:** [Añade aquí tu URL de LinkedIn]
+- **LinkedIn:** [juan-josé-jiménez-guardo](https://www.linkedin.com/in/juan-jos%C3%A9-jim%C3%A9nez-guardo-7a9924364/)
 - **GitHub:** [@JuanJimenezGuardo](https://github.com/JuanJimenezGuardo)
 
 ---
